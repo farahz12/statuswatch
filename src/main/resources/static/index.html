@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StatusWatch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>StatusWatch</h1>
+
+  <form id="form">
+    <label>Nom <input id="name" required maxlength="255"></label>
+    <label>Adresse <input id="url" type="url" required maxlength="255"></label>
+    <button>Ajouter</button>
+  </form>
+  <p id="message" role="status"></p>
+
+  <table>
+    <thead><tr><th>Nom</th><th>Adresse</th><th>Action</th></tr></thead>
+    <tbody id="monitors"></tbody>
+  </table>
+
+  <script src="app.js"></script>
+</body>
+</html>
